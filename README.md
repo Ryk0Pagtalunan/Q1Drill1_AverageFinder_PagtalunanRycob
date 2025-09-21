@@ -1,0 +1,2 @@
+# Q1Drill1_AverageFinder_PagtalunanRycob
+Average Finder
